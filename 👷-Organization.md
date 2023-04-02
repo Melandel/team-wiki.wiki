@@ -16,9 +16,9 @@
 \- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
 </details>
 
-| 🔁 Practice | Return-on-investment | Notes |
+| 🔁 Practice | Desired value | Notes |
 |--|--|--|
-| Daily stand-up meeting | - | - |
+| Daily stand-up meeting | `FillMe` | `FillMe` |
 
 ### Values
 <details><summary><i>Values are the roots of the things we like and don't like in a situation.</i></summary>
