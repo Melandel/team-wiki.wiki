@@ -26,7 +26,7 @@ The most important parts are indicated by icons 🔰 🚩 🚀 📕 📖 🔍 �
 
 | Page | Content |
 | ------------- | -------- |
-| **Onboarding 🔰** | **Everything** a newcomer needs to know in order to work within our younit |
+| **Onboarding 🔰** | **Everything** a newcomer needs to know in order to work within our team |
 | **Organization** | Vision about team work, team spirit, expectations from each other, etc |
 | **Retrospectives** | Minutes of our retrospective meetings |
 | **Technical debt & Technical excellency** | Minutes of our technical meetings |
