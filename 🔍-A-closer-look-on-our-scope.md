@@ -9,10 +9,19 @@ The `SubDomainName process` is a `step` inside a `DomainName process` `workflow`
 While the `DomainName process` is responsible for `FillMe`, the `SubDomainName process` is only responsible for `FillMe`.
 
 ## `FillMe` process during the `FillMe` Workflow
-some context/terminology & a diagram
+* `FillMe` does `FillMe`
+* `FillMe` does `FillMe`
+
+![our-scope-1.svg](https://plantuml.com/en/sequence-diagram)
 
 ## `FillMe` process during the `FillMe` Workflow
-some context/terminology & a diagram
+* `FillMe` does `FillMe`
+* `FillMe` does `FillMe`
+
+![our-scope-2.svg](https://plantuml.com/en/sequence-diagram)
 
 ## Zoom on `FillMe`
-some context/terminology & a diagram
+* `FillMe` does `FillMe`
+* `FillMe` does `FillMe`
+
+![our-scope-3.svg](https://plantuml.com/en/sequence-diagram)
