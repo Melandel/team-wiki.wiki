@@ -9,6 +9,8 @@ The MyTeam team is responsible for `FillMe`
 
 ### Team Members
 You can use the [trombinoscope][trombi] if you are looking for some visual flare, at the cost of typing names in the search bar...
+
+Current team members:
 * John DOE - Product Owner ; in the organization since `May the 23rd 2022`🤩
 * Jane DOE - QA Engineer ; in the organization since `June the 7th 2019`
 * Bob DOE - Lead developer ; in the organization since `September the 16th 2019`
