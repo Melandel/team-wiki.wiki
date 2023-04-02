@@ -8,11 +8,11 @@ MyNiceProduct ([repo][repo]) is a product that `FillMe`.
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_**Step-by-step instructions** for common tasks._  
 &nbsp;  
 
->[<u>**📖 Background**</u>][background]: Explanations  
+>[<u>**📖 Key topics**</u>][background]: Explanations  
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_**Deep-dives** about key topics._  
 &nbsp;  
 
->[<u>**🔍 Reference**</u>][reference]: Listing of resources  
+>[<u>**🔍 Resources**</u>][reference]: Listing of resources  
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Hyperlinks to **every resource**._  
 &nbsp;  
 
