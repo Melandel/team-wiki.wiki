@@ -2,7 +2,7 @@
 
 We made a wiki for you with everything you need!
 
-The most important parts are indicated by icons 🔰 🚩 🚀 📕 📖 🔍 🗂.
+The most important parts are indicated by icons 🔰 ▶ 🚀 📕 📖 🔍 🗂.
 
 | Page | Content |
 | ------------- | -------- |
