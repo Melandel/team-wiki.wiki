@@ -9,7 +9,7 @@
 > First, a master gardener knows more techniques than I do, and he's better at the techniques we both know.  
 > Technique matters because if you don't dig and plant things, you certainly aren't gardening.  
 > Call this level of knowledge and understanding `practices`, things you actually do.  
-> Practices are are the things you do day-to-day.
+> Practices are the things you do day-to-day.
 
 ### Values
 > Even if I knew all the same gardening practices as a master gardener, I still wouldn't be a gardener.  
