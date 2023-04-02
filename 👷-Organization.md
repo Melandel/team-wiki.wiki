@@ -16,7 +16,7 @@
 \- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
 </details>
 
-| 🔁 Practice | Goal | Notes |
+| 🔁 Practice | Return-on-investment | Notes |
 |--|--|--|
 | Daily stand-up meeting | - | - |
 
