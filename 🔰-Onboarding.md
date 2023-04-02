@@ -1,7 +1,7 @@
 ## Welcome to the `FillMe` team ! <3
 
 We made a wiki for you with everything you need:
-* In our [🚩 Products][products] pages, you'll find all you need about our applications:
+* In our [▶ Products][products] pages, you'll find all you need about our applications:
   * 🚀 Practical introductions to help you get started with the code & learning the most relevant concepts
   * 📕 How-tos in case you have enough vocabulary to _ask_ a question, but want to know the _how_
   * 📖 Background information to help you understand how things evolved to what they are now
