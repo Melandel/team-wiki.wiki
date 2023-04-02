@@ -1,5 +1,7 @@
 MyNiceProduct ([repo][repo]) is a product that `FillMe`.
 
+&nbsp;
+
 > [<u>**🚀 Getting started**</u>][getting_started]: Tutorials `start here!`  
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Practical guides for **newcomers**._  
 &nbsp;  
