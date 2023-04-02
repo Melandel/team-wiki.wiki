@@ -1,5 +1,4 @@
-🔰 Onboarding
-
+[🔰 Onboarding][]
 > [💬 Organizational terminology][organizational_terminology]  
 > [💰 Business Domain & Scope][business_domain_and_scope]  
 > [🔍 A closer look on our scope][a_closer_look_on_our_scope]  
@@ -33,3 +32,4 @@
 [data_engineering]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%94%AC-Data-Engineering
 [textbook_project_considerations]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%81-Textbook-project-considerations
 [catalog_of_terms]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%93%91-Catalog-of-terms
+[onboarding]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%94%B0-Onboarding
