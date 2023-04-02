@@ -34,16 +34,16 @@
 \- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
 </details>
 
-| 🙌 Value | Notes |
+| 🙌 Value | We believe that... |
 |--|--|
-| **Individuals and interactions** _over processes and tools_ | We believe that `FillMe` |
-| _Not only working software, but also_ **well-crafted software** | We believe that `FillMe` |
-| **Working software** _over comprehensive documentation_ | We believe that `FillMe` |
-| _Not only individuals and interactions, but also_ **a community of professionals** | We believe that `FillMe` |
-| **Customer collaboration** _over contract negotiation_ | We believe that `FillMe` |
-| _Not only customer collaboration, but also_ **productive partnerships** | We believe that `FillMe` |
-| **Responding to change** _over following a plan_ | We believe that `FillMe` |
-| _Not only responding to change, but also_ **steadily adding value** | We believe that `FillMe` |
+| **Individuals and interactions** _over processes and tools_ |`FillMe` |
+| _Not only working software, but also_ **well-crafted software** | `FillMe` |
+| **Working software** _over comprehensive documentation_ | `FillMe` |
+| _Not only individuals and interactions, but also_ **a community of professionals** | `FillMe` |
+| **Customer collaboration** _over contract negotiation_ | `FillMe` |
+| _Not only customer collaboration, but also_ **productive partnerships** | `FillMe` |
+| **Responding to change** _over following a plan_ | `FillMe` |
+| _Not only responding to change, but also_ **steadily adding value** | `FillMe` |
 
 ### Principles
 <details><summary><i>Principles are domain-specific guidelines for life.</i></summary>
