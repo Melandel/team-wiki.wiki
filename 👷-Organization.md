@@ -69,12 +69,20 @@
 
 \- [Source](https://www.scruminc.com/definition-of-ready/)
 
+| 🧿 Definition of Ready | Intended purpose | Team's feeling about it |
+|--|--|--|
+| A scope is defined | `FillMe` | `FillMe` |
+
 ### Definition of Done
 > The moment a Product Backlog item meets the Definition of Done, an Increment is born.  
 > The Definition of Done is the commitment contained within the Increment artifact.  
 > Think of the DoD as what the organization requires before it can deliver a PBI to the end user.
 
 \- [Source](https://www.scruminc.com/definition-of-done/)
+
+| 🎯 Definition of Done | Intended purpose | Team's feeling about it |
+|--|--|--|
+| Deployment in prod has completed | `FillMe` | `FillMe` |
 
 ## ➡ Development Workflow
 | Step | Comments |
