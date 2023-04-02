@@ -16,12 +16,20 @@
 > &nbsp;&nbsp;&nbsp;&nbsp;[👁 Textbook project considerations][textbook_project_considerations]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[📑 Catalog of terms][catalog_of_terms]
 
+> [<u>**👷 Organization**</u>][organization]  
+> &nbsp;&nbsp;&nbsp;&nbsp;[🚁 Support & Monitoring][support_and_monitoring]  
+> &nbsp;&nbsp;&nbsp;&nbsp;[🎭 Retrospectives][retrospectives]  
+> &nbsp;&nbsp;&nbsp;&nbsp;[⚜ Technical debt & Technical excellence][technical_debt_and_technical_excellence]  
+> &nbsp;&nbsp;&nbsp;&nbsp;[▶ Products][products]  
+> &nbsp;&nbsp;&nbsp;&nbsp;[⚔ Projects][projects]  
+> &nbsp;&nbsp;&nbsp;&nbsp;[🗂 Archive][archive]  
+
 [organizational_terminology]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%AC-Organizational-terminology
 [business_domain_and_scope]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%B0-Business-Domain-&-Scope
 [a_closer_look_on_our_scope]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%94%8D-A-closer-look-on-our-scope
 [technical_breakdown]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%A7%B1-Technical-Breakdown
 [from_backlog_to_prod]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%9A%80-From-Backlog-to-Prod
-[development_guidelines]: [development_guidelines](https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%8D-Development-guidelines)
+[development_guidelines]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%8D-Development-guidelines
 [documentation]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%8D-Development-guidelines
 [configuration]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%94%A7-Configuration
 [monitoring]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%80-Monitoring
@@ -33,3 +41,10 @@
 [textbook_project_considerations]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%81-Textbook-project-considerations
 [catalog_of_terms]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%93%91-Catalog-of-terms
 [onboarding]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%94%B0-Onboarding
+[organization]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%B7-Organization
+[support_and_monitoring]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%9A%81-Support-&-Monitoring
+[retrospectives]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%8E%AD-Retrospectives
+[technical_debt_and_technical_excellence]: https://github.com/Melandel/team-wiki/wiki/%E2%9A%9C-Technical-debt-&-Technical-excellence
+[products]: https://github.com/Melandel/team-wiki/wiki/%E2%96%B6-Products
+[projects]: https://github.com/Melandel/team-wiki/wiki/%E2%9A%94-Projects
+[archive]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%97%82-Archive
