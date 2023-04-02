@@ -1,20 +1,21 @@
-* 🔰 Onboarding
-  * [💬 Organizational terminology][organizational_terminology]
-  * [💰 Business Domain & Scope][business_domain_and_scope]
-  * [🔍 A closer look on our scope][a_closer_look_on_our_scope]
-  * [🧱 Technical Breakdown][technical_breakdown]
-  * [🚀 From Backlog to Prod][from_backlog_to_prod]
-  * [👍 Development guidelines][development_guidelines]
-  * [📚 Documentation][documentation]
-  * [🔧 Configuration][configuration]
-  * [👀 Monitoring][monitoring]
-  * [🕵 Investigation][investigation]
-  * [🎙 Communication][communication]
-  * [🤝 Interactions with other teams][interactions_with_other_teams]
-  * [🏴‍☠️ Security & Data Protection][security_and_data_protection]
-  * [🔬 Data Engineering][data_engineering]
-  * [👁 Textbook project considerations][textbook_project_considerations]
-  * [📑 Catalog of terms][catalog_of_terms]
+🔰 Onboarding
+
+> [💬 Organizational terminology][organizational_terminology]  
+> [💰 Business Domain & Scope][business_domain_and_scope]  
+> [🔍 A closer look on our scope][a_closer_look_on_our_scope]  
+> [🧱 Technical Breakdown][technical_breakdown]  
+> [🚀 From Backlog to Prod][from_backlog_to_prod]  
+> [👍 Development guidelines][development_guidelines]  
+> [📚 Documentation][documentation]  
+> [🔧 Configuration][configuration]  
+> [👀 Monitoring][monitoring]  
+> [🕵 Investigation][investigation]  
+> [🎙 Communication][communication]  
+> [🤝 Interactions with other teams][interactions_with_other_teams]  
+> [🏴‍☠️ Security & Data Protection][security_and_data_protection]  
+> [🔬 Data Engineering][data_engineering]  
+> [👁 Textbook project considerations][textbook_project_considerations]  
+> [📑 Catalog of terms][catalog_of_terms]
 
 [organizational_terminology]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%AC-Organizational-terminology
 [business_domain_and_scope]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%B0-Business-Domain-&-Scope
