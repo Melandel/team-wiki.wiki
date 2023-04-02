@@ -16,6 +16,10 @@
 \- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
 </details>
 
+| 🔁 Practice | Goal | Notes |
+|--|--|--|
+| Daily stand-up meeting | - | - |
+
 ### Values
 <details><summary><i>Values are the roots of the things we like and don't like in a situation.</i></summary>
 
@@ -29,6 +33,17 @@
 
 \- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
 </details>
+
+| 🙌 Value | Notes |
+|--|--|
+| **Individuals and interactions** _over processes and tools_ | We believe that `FillMe` |
+| _Not only working software, but also_ **well-crafted software** | We believe that `FillMe` |
+| **Working software** _over comprehensive documentation_ | We believe that `FillMe` |
+| _Not only individuals and interactions, but also_ **a community of professionals** | We believe that `FillMe` |
+| **Customer collaboration** _over contract negotiation_ | We believe that `FillMe` |
+| _Not only customer collaboration, but also_ **productive partnerships** | We believe that `FillMe` |
+| **Responding to change** _over following a plan_ | We believe that `FillMe` |
+| _Not only responding to change, but also_ **steadily adding value** | We believe that `FillMe` |
 
 ### Principles
 <details><summary><i>Principles are domain-specific guidelines for life.</i></summary>
