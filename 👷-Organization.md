@@ -16,7 +16,7 @@
 \- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
 </details>
 
-| 🔁 Practice | Desired value | Notes |
+| 🔁 Practice | Intended purpose | Team's feeling about it |
 |--|--|--|
 | Daily stand-up meeting | `FillMe` | `FillMe` |
 
