@@ -2,7 +2,7 @@ The `Domain` domain is about `FillMe`.
 
 The MyTeam team is responsible for `FillMe`
 
-**Team members**
+## The Team
 
 * John DOE - Product Owner ; in the organization since `May the 23rd 2022`🤩
 * Jane DOE - QA Engineer ; in the organization since `June the 7th 2019`
@@ -22,14 +22,25 @@ Also, former team members that we love and adore, you were gone too soon:
 You can use the [trombinoscope][trombi] if you are looking for some visual flare, at the cost of typing names in the search bar...
 
 
-**Scope of responsability**
+### Scope of responsability
 * `FillMe`, `FillMe`, `FillMe`, `FillMe` (see [🚩 Products][products])
 
-## Contact
+### Contact
  * Public Slack channel : [`FillMe`](https://pretdunion.slack.com/archives/CPE4NR4AV) (@`FillMe`)
 
-## Wiki Structure
-Our `FillMe` Unit Team's wiki is structured as follow:
+## Our wiki's structure
+Here's our wiki's structure. The most important parts are indicated by Icons 🔰 🚩 🚀 📕 📖 🔍 🗂.
+
+| Page | Content |
+| ------------- | -------- |
+| **Onboarding 🔰** | **Everything** a newcomer needs to know in order to work within our younit |
+| **Organization** | Vision about team work, team spirit, expectations from each other, etc |
+| **Retrospectives** | Minutes of our retrospective meetings |
+| **Technical debt & Technical excellency** | Minutes of our technical meetings |
+| **Team objectives** | Minutes of our team objectives meetings |
+| **Products 🚩** | Technical and functional documentation. For each product, the following [documentation structure][divio_doc_structure] was implemented:<table style="padding-left:25px"> <thead> <tr> <th>Section</th> <th>Format</th> <th>Contains...</th> </tr> </thead> <tbody> <tr> <td><strong>🚀 Getting Started</strong></td> <td>Tutorials.</td> <td>... a hands-on introduction to RejectionRule for developers.</td> </tr> <tr> <td><strong>📕 How-to</strong></td> <td>Step-by-step guides.</td> <td>... key tasks and common problems.</td> </tr> <tr> <td><strong>📖 Background</strong></td> <td>Explanations.</td> <td>... clarification and discussion on key topics.</td> </tr> <tr> <td><strong>🔍 Reference</strong></td> <td>Listing of resources.</td> <td>... hyperlinks to source code, configuration, databases, pipelines, monitoring, permissions, etc.</td> </tr> </tbody> </table>|
+| **Projects** | Technical and functional documentation about ongoing/potential projects |
+| **Archive 🗂** | Storage for elements that exist only to be referenced elsewhere |
 
 ```
 Evaluation
@@ -43,42 +54,23 @@ Evaluation
     |-- 🗂 Archive                             // Storage for elements that exist only to be referenced elsewhere
 ```
 
-### 🚩 Products pages
-Each Product wiki page is parent to the pages of the related git repositories, under which the [divio documentation system structure][divio_doc_structure] is implemented:
-| Document type | Use Case |
-| ------------- | -------- |
-| **🚀 Tutorials** | Introduce the application to developers |
-| **📕 How-to guides** | Cover key tasks and operations and common problems |
-| **📖 Topics** | Clarify and discuss of key topics |
-| **🔍 Reference** | Cover tools, components, commands and resources |
 
-```
-Template:                                        In practice:
+| Section | Documents| Contains |
+| ------------- | -------- | -- |
+| **🚀 Getting Started** | Tutorials. |  ... a hands-on introduction to RejectionRule for developers. |
+| **📕 How-to** | Step-by-step guides. | ... key tasks and common problems. |
+| **📖 Background** | Explanations. | ... clarification and discussion on key topics. |
+| **🔍 Reference** | Listing of resources. | ... hyperlinks to source code, configuration, databases, pipelines, monitoring, permissions, etc. |
 
-<Team Name>                                      FillMe
-    |-- Products                                     |-- Products
-        |-- <ProductName>                                |-- FillMe
-            |-- <listing of tutorials>                       |-- 🚀 Get Started
-            |-- <listing of how-to guides>                   |-- 📕 How-to
-            |-- <listing of topics>                          |-- 📖 Background
-            `-- <listing of reference items>                 `-- 🔍 Reference
-                                                         |-- FillMe
-                                                             |-- 🚀 Get Started
-                                                             |-- 📕 How-to
-                                                             |-- 📖 Background
-                                                             `-- 🔍 Reference
-                                                         |-- FillMe
-                                                             |-- 🚀 Get Started
-                                                             |-- 📕 How-to
-                                                             |-- 📖 Background
-                                                             `-- 🔍 Reference
-                                                         |-- etc.
+<!--
+| Section | Documents| Contains |
+| ------------- | -------- | -- |
+| **🚀 Getting Started** | Tutorials. |  ... a hands-on introduction to RejectionRule for developers. |
+| **📕 How-to** | Step-by-step guides. | ... key tasks and common problems. |
+| **📖 Background** | Explanations. | ... clarification and discussion on key topics. |
+| **🔍 Reference** | Listing of resources. | ... hyperlinks to source code, configuration, databases, pipelines, monitoring, permissions, etc. |
+-->
 
-
-```
-
-[domains]: https://www.google.com/search?q=foo
-[divio_doc_structure]: https://documentation.divio.com/introduction
 <!-- Listing -->
 <!-- -->
 
@@ -86,3 +78,5 @@ Template:                                        In practice:
 [Minhtam_personalreadme]: https://github.com/Melandel/pristineness/blob/tmp/welcome/contributors/minh-tam_tran.md
 [products]: https://www.google.com/search?q=products
 [contact-chat]: https://www.google.com/search?q=contact-chat
+[domains]: https://www.google.com/search?q=foo
+[divio_doc_structure]: https://documentation.divio.com/introduction
