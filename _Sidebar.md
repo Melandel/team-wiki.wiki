@@ -25,6 +25,9 @@
 
 > [<u>**🎨 MyNiceProduct**</u>][my_nice_product]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[🚀 Getting Started][getting_started]  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🚀 Developer setup][developer_setup]  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[💹 Main Workflow][main_workflow]  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🕝 Timeline & Vision][timeline_and_vision]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[📕 How to][how_to]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[📖 Key Topics][key_topics]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[🔍 Resources][resources]  
@@ -58,3 +61,6 @@
 [how_to]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%93%95-How-to
 [key_topics]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%93%96-Key-Topics
 [resources]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%94%8D-Resources
+[developer_setup]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%9A%80-Developer-setup
+[main_workflow]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%B9-Main-Workflow
+[timeline_and_vision]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%95%9D-Timeline-&-Vision
