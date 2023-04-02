@@ -1,4 +1,4 @@
-[🔰 Onboarding][]
+[🔰 Onboarding][onboarding]
 > [💬 Organizational terminology][organizational_terminology]  
 > [💰 Business Domain & Scope][business_domain_and_scope]  
 > [🔍 A closer look on our scope][a_closer_look_on_our_scope]  
