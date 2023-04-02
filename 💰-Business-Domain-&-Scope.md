@@ -10,7 +10,9 @@
 
 ## `FillMe`'s 3 types of clients
 The following use case diagram quickly sums up `FillMe`'s role in its business domain.
+
 ![organization_use_cases.svg](https://plantuml.com/en/use-case-diagram#9b9f78e65119262a)
+
 * B2B (Business-to-Business) clients refer to `FillMe`
 * Business Providers refer to platforms such as `FillMe` that `FillMe` `FillMe`.
 * B2C (Business-to-Consumer) clients refer to `FillMe`'s websites.
