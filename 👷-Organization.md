@@ -6,12 +6,19 @@
 \- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
 
 ### Practices
+<details><summary><i>Practices are the things you do day-to-day.</i></summary>
+
 > First, a master gardener knows more techniques than I do, and he's better at the techniques we both know.  
 > Technique matters because if you don't dig and plant things, you certainly aren't gardening.  
 > Call this level of knowledge and understanding `practices`, things you actually do.  
-> Practices are the things you do day-to-day.
+> Practices are the things you do day-to-day.  
+
+\- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
+</details>
 
 ### Values
+<details><summary><i>Values are the roots of the things we like and don't like in a situation.</i></summary>
+
 > Even if I knew all the same gardening practices as a master gardener, I still wouldn't be a gardener.  
 > A gardener has a highly developed sense of what is good and bad about gardening. They can look at a whole garden and get a gut sense of what's working and what isn't.  
 > Where I might be proud of my ability to correctly prune a branch, they might see that the whole tree should come out.  
@@ -20,13 +27,21 @@
 > Call this level of knowledge and understanding `values`.  
 > Values are the roots of the things we like and don't like in a situation.  
 
+\- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
+</details>
+
 ### Principles
+<details><summary><i>Principles are domain-specific guidelines for life.</i></summary>
+
 > Values and practices are an ocean apart.  
 > Values are universal. Ideally, my values as I work are exactly the same as my values in the rest of my life.  
 > Practices, however, are intensely situated. For example, getting feedback is expressed in very different forms when programming and when diapering a baby.  
 > Bridging the gap between values and practices are `principles`.  
 > Principles are domain-specific guidelines for life.  
 > In gardening, Marigolds naturally repel some of the bugs that eat strawberries. Planting them together is a `practice`. Companion planting is the `principle`.  
+
+\- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
+</details>
 
 ## 🧿 Definition of Ready and 🎯 Definition of Done
 ### Definition of Ready
