@@ -58,6 +58,10 @@
 \- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
 </details>
 
+| 💪 Principle | Because... |
+|--|--|--|
+| Always keep a channel for informal communication up and running | `FillMe` |
+
 ## 🧿 Definition of Ready and 🎯 Definition of Done
 ### Definition of Ready
 > Having a Definition of Ready means that stories must be immediately actionable.  
