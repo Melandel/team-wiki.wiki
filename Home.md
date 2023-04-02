@@ -20,7 +20,7 @@ Former Team Members:
 * Qux Quux - formerly Product Owner until `May the 23rd 2022` ; in the organization since `September the 1st 2021`
 
 ## The Wiki
-The most important parts are indicated by Icons 🔰 🚩 🚀 📕 📖 🔍 🗂.
+The most important parts are indicated by icons 🔰 🚩 🚀 📕 📖 🔍 🗂.
 
 | Page | Content |
 | ------------- | -------- |
