@@ -5,7 +5,7 @@ The MyTeam team is responsible for `FillMe`
 ## The Team
 ### Contact & Scope of responsibility
 * Public Slack channel : [`FillMe`](https://pretdunion.slack.com/archives/CPE4NR4AV) (@`FillMe`)
-* `FillMe`, `FillMe`, `FillMe`, `FillMe` (see [🚩 Products][products])
+* [Products][products]: `FillMe`, `FillMe`, `FillMe`, `FillMe`
 
 ### Team Members
 Current:
