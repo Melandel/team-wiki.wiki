@@ -31,7 +31,7 @@ The most important parts are indicated by icons 🔰 🚩 🚀 📕 📖 🔍 �
 | **Retrospectives** | Minutes of our retrospective meetings |
 | **Technical debt & Technical excellency** | Minutes of our technical meetings |
 | **Team objectives** | Minutes of our team objectives meetings |
-| **Products 🚩** | Technical and functional [documentation][divio_doc_structure] about our products<table style="padding-left:25px"> <tbody> <tr><td colspan="2"><i>For each product</i></td></tr><tr> <td><code>🚀 Getting Started</code></td> <td>Practical guides for **new developers**.</td> </tr> <tr> <td><code>📕 How-to</code></td> <td>**Step-by-step instructions** for common tasks.</td> </tr> <tr> <td><code>📖 Background</code></td> <td>**Deep-dives** about key topics.</td> </tr> <tr> <td><code>🔍 Reference</code></td> <td>Hyperlinks to **everything**.</td> </tr> </tbody> </table>|
+| **Products 🚩** | Technical and functional [documentation][divio_doc_structure] about our products<table style="padding-left:25px"> <tbody> <tr><td colspan="2"><i>For each product</i></td></tr><tr> <td><code>🚀 Getting Started</code></td> <td>Practical guides for **newcomers**.</td> </tr> <tr> <td><code>📕 How-to</code></td> <td>**Step-by-step instructions** for common tasks.</td> </tr> <tr> <td><code>📖 Background</code></td> <td>**Deep-dives** about key topics.</td> </tr> <tr> <td><code>🔍 Reference</code></td> <td>Hyperlinks to **everything**.</td> </tr> </tbody> </table>|
 | **Projects** | Technical and functional documentation about ongoing/potential projects |
 | **Archive 🗂** | Storage for elements that exist only to be referenced elsewhere |
 
