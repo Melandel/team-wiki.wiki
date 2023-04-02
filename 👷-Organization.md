@@ -59,7 +59,7 @@
 </details>
 
 | 💪 Principle | Because... |
-|--|--|--|
+|--|--|
 | Always keep a channel for informal communication up and running | `FillMe` |
 
 ## 🧿 Definition of Ready and 🎯 Definition of Done
