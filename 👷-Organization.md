@@ -16,7 +16,7 @@
 > A gardener has a highly developed sense of what is good and bad about gardening. They can look at a whole garden and get a gut sense of what's working and what isn't.  
 > Where I might be proud of my ability to correctly prune a branch, they might see that the whole tree should come out.  
 > They see this not because they are a better pruner than I am, but because they have an overall sense of the forces at work in the garden.  
-> I have to work at what is simple and and obvious to him.  
+> I have to work at what is simple and obvious to him.  
 > Call this level of knowledge and understanding `values`.  
 > Values are the roots of the things we like and don't like in a situation.  
 
