@@ -42,35 +42,6 @@ Here's our wiki's structure. The most important parts are indicated by Icons �
 | **Projects** | Technical and functional documentation about ongoing/potential projects |
 | **Archive 🗂** | Storage for elements that exist only to be referenced elsewhere |
 
-```
-Evaluation
-    |-- 🔰 Onboarding                          // Everything a newcomer needs to know in order to work within our younit
-    |-- Organization                          // Vision about team work, team spirit, expectations from each other, etc
-    |-- Retrospectives                          // Minutes of our retrospective meetings
-    |-- Technical debt & Technical excellency   // Minutes of our technical meetings
-    |-- Team objectives                         // Minutes of our team objectives meetings
-    |-- 🚩 Products                                // Technical and functional documentation about the Products managed by the team
-    |-- Projects                                  // Technical and functional documentation about ongoing/potential projects
-    |-- 🗂 Archive                             // Storage for elements that exist only to be referenced elsewhere
-```
-
-
-| Section | Documents| Contains |
-| ------------- | -------- | -- |
-| **🚀 Getting Started** | Tutorials. |  ... a hands-on introduction to RejectionRule for developers. |
-| **📕 How-to** | Step-by-step guides. | ... key tasks and common problems. |
-| **📖 Background** | Explanations. | ... clarification and discussion on key topics. |
-| **🔍 Reference** | Listing of resources. | ... hyperlinks to source code, configuration, databases, pipelines, monitoring, permissions, etc. |
-
-<!--
-| Section | Documents| Contains |
-| ------------- | -------- | -- |
-| **🚀 Getting Started** | Tutorials. |  ... a hands-on introduction to RejectionRule for developers. |
-| **📕 How-to** | Step-by-step guides. | ... key tasks and common problems. |
-| **📖 Background** | Explanations. | ... clarification and discussion on key topics. |
-| **🔍 Reference** | Listing of resources. | ... hyperlinks to source code, configuration, databases, pipelines, monitoring, permissions, etc. |
--->
-
 <!-- Listing -->
 <!-- -->
 
