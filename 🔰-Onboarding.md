@@ -1,23 +1,27 @@
 ## Welcome to the `FillMe` team ! <3
 
-We made a wiki for you with everything you need:
-* In our [▶ Products][products] pages, you'll find all you need about our applications:
-  * 🚀 Practical introductions to help you get started with the code & learning the most relevant concepts
-  * 📕 How-tos in case you have enough vocabulary to _ask_ a question, but want to know the _how_
-  * 📖 Background information to help you understand how things evolved to what they are now
-  * 🔍 An inventory of all locations to the resources related to the application so you can look at the data right in the eyes
-* Please read our 🔰 Onboarding pages to be properly introduced with younited, its organization and its business domain!
+We made a wiki for you with everything you need!
 
-🚀 Start with [💬 Organizational terminology][terminology]
+The most important parts are indicated by icons 🔰 🚩 🚀 📕 📖 🔍 🗂.
 
+| Page | Content |
+| ------------- | -------- |
+| **Onboarding 🔰** `start here!` | **Everything** a newcomer needs to know in order to work within our team |
+| **Organization** | Vision about team work, team spirit, expectations from each other, etc |
+| **Retrospectives** | Minutes of our retrospective meetings |
+| **Technical debt & Technical excellency** | Minutes of our technical meetings |
+| **Team objectives** | Minutes of our team objectives meetings |
+| **Products ▶** | Technical and functional [documentation][divio_doc_structure] about our products<table style="padding-left:25px"> <tbody> <tr><td colspan="2"><i>For each product</i></td></tr><tr> <td><code>🚀 Getting Started</code></td> <td>Practical guides for **newcomers**.</td> </tr> <tr> <td><code>📕 How-to</code></td> <td>**Step-by-step instructions** for common tasks.</td> </tr> <tr> <td><code>📖 Key topics</code></td> <td>**Deep-dives** about key topics.</td> </tr> <tr> <td><code>🔍 Resources</code></td> <td>Hyperlinks to **every resource**.</td> </tr> </tbody> </table>|
+| **Projects** | Technical and functional documentation about ongoing/potential projects |
+| **Archive 🗂** | Storage for elements that exist only to be referenced elsewhere |
+
+&nbsp;
 
 We hope you will enjoy being part of this team!
 
 &nbsp;
 
-* **
-
-Other things will be of interest:
+Here are other things you may want to try:
 * Meeting the people!
   * The tech leads of adjacent teams: [`FillMe`][adjacent_team_1], [`FillMe`][adjacent_team_2], [`FillMe`][adjacent_team_3], 
   * Our dear [team members][team], and in particular your amazing PO :D
