@@ -28,7 +28,7 @@ You can use the [trombinoscope][trombi] if you are looking for some visual flare
 ### Contact
  * Public Slack channel : [`FillMe`](https://pretdunion.slack.com/archives/CPE4NR4AV) (@`FillMe`)
 
-## Our wiki's structure
+## The wiki
 Here's our wiki's structure. The most important parts are indicated by Icons 🔰 🚩 🚀 📕 📖 🔍 🗂.
 
 | Page | Content |
