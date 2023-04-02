@@ -17,12 +17,12 @@
 > &nbsp;&nbsp;&nbsp;&nbsp;[📑 Catalog of terms][catalog_of_terms]
 
 > [<u>**👷 Organization**</u>][organization]  
-> &nbsp;&nbsp;&nbsp;&nbsp;[🚁 Support & Monitoring][support_and_monitoring]  
-> &nbsp;&nbsp;&nbsp;&nbsp;[🎭 Retrospectives][retrospectives]  
-> &nbsp;&nbsp;&nbsp;&nbsp;[⚜ Technical debt & Technical excellence][technical_debt_and_technical_excellence]  
-> &nbsp;&nbsp;&nbsp;&nbsp;[▶ Products][products]  
-> &nbsp;&nbsp;&nbsp;&nbsp;[⚔ Projects][projects]  
-> &nbsp;&nbsp;&nbsp;&nbsp;[🗂 Archive][archive]  
+> [<u>**🚁 Support & Monitoring**</u>][support_and_monitoring]  
+> [<u>**🎭 Retrospectives**</u>][retrospectives]  
+> [<u>**⚜ Technical debt & Technical excellence**</u>][technical_debt_and_technical_excellence]  
+> [<u>**▶ Products**</u>][products]  
+> [<u>**⚔ Projects**</u>][projects]  
+> [<u>**🗂 Archive**</u>][archive]  
 
 [organizational_terminology]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%AC-Organizational-terminology
 [business_domain_and_scope]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%B0-Business-Domain-&-Scope
