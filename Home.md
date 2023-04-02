@@ -19,7 +19,7 @@ Former Team Members:
 * Foo BAR - a flying developer that stayed until `November the 15th 2021` ; in the organization since `October the 30th 2017`
 * Qux Quux - formerly Product Owner until `May the 23rd 2022` ; in the organization since `September the 1st 2021`
 
-## The wiki
+## The Wiki
 Here's our wiki's structure. The most important parts are indicated by Icons 🔰 🚩 🚀 📕 📖 🔍 🗂.
 
 | Page | Content |
