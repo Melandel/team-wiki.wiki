@@ -19,7 +19,7 @@ Former Team Members:
 * Foo BAR - a flying developer that stayed until `November the 15th 2021` ; in the organization since `October the 30th 2017`
 * Qux Quux - formerly Product Owner until `May the 23rd 2022` ; in the organization since `September the 1st 2021`
 
-You can use the [trombinoscope][trombi] if you are looking for some visual flare, at the cost of typing names in the search bar...
+> You can use the [trombinoscope][trombi] if you are looking for some visual flare, at the cost of typing names in the search bar...
 
 ## The Wiki
 The most important parts are indicated by icons 🔰 🚩 🚀 📕 📖 🔍 🗂.
