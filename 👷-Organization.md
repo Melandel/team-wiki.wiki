@@ -1,9 +1,34 @@
-## 🙌 Values, 💪 Principles & 🔁 Practices
-### Values
-### Principles
-### Practices
+## 🙌 Values, 💪 Principles and 🔁 Practices
+> You can learn the basic techniques of gardening quickly from a book, but that doesn't make you a gardener.  
+> I dig and plant and water and weed, but I am not a master gardener.  
+> What are the differences between me and a master gardener?
 
-## 🧿 Definition of Ready & 🎯 Definition of Done
+\- [Source](https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/)
+
+### Practices
+> First, a master gardener knows more techniques than I do, and he's better at the techniques we both know.  
+> Technique matters because if you don't dig and plant things, you certainly aren't gardening.  
+> Call this level of knowledge and understanding `practices`, things you actually do.  
+> Practices are are the things you do day-to-day.
+
+### Values
+> Even if I knew all the same gardening practices as a master gardener, I still wouldn't be a gardener.  
+> A gardener has a highly developed sense of what is good and bad about gardening. They can look at a whole garden and get a gut sense of what's working and what isn't.  
+> Where I might be proud of my ability to correctly prune a branch, they might see that the whole tree should come out.  
+> They see this not because they are a better pruner than I am, but because they have an overall sense of the forces at work in the garden.  
+> I have to work at what is simple and and obvious to him.  
+> Call this level of knowledge and understanding `values`.  
+> Values are the roots of the things we like and don't like in a situation.  
+
+### Principles
+> Values and practices are an ocean apart.  
+> Values are universal. Ideally, my values as I work are exactly the same as my values in the rest of my life.  
+> Practices, however, are intensely situated. For example, getting feedback is expressed in very different forms when programming and when diapering a baby.  
+> Bridging the gap between values and practices are `principles`.  
+> Principles are domain-specific guidelines for life.  
+> In gardening, Marigolds naturally repel some of the bugs that eat strawberries. Planting them together is a `practice`. Companion planting is the `principle`.  
+
+## 🧿 Definition of Ready and 🎯 Definition of Done
 ### Definition of Ready
 > Having a Definition of Ready means that stories must be immediately actionable.  
 > The Team must be able to determine what needs to be done and the amount of work required to complete the Product Backlog Item.
