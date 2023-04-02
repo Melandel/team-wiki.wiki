@@ -14,7 +14,7 @@
 > &nbsp;&nbsp;&nbsp;&nbsp;[🏴‍☠️ Security & Data Protection][security_and_data_protection]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[🔬 Data Engineering][data_engineering]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[👁 Textbook project considerations][textbook_project_considerations]  
-> &nbsp;&nbsp;&nbsp;&nbsp;[📑 Catalog of terms][catalog_of_terms]
+> &nbsp;&nbsp;&nbsp;&nbsp;[📑 Catalog of terms][catalog_of_terms]  
 > [<u>**👷 Organization**</u>][organization]  
 > [<u>**🚁 Support & Monitoring**</u>][support_and_monitoring]  
 > [<u>**🎭 Retrospectives**</u>][retrospectives]  
