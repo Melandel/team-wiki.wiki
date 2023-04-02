@@ -1,4 +1,6 @@
-Tutorials designed to help newcomers get a gross idea about some key aspects of the product.
+Tutorials.
+
+Designed to help `newcomers` get _a gross idea_ about some _key aspects_ of the product.
 
 <!-- Listing -->
 <!-- -->
