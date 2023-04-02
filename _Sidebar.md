@@ -23,6 +23,8 @@
 > [<u>**⚔ Projects**</u>][projects]  
 > [<u>**🗂 Archive**</u>][archive]  
 
+> [<u>**🎨 MyNiceProduct**</u>][my_nice_product]  
+
 [organizational_terminology]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%AC-Organizational-terminology
 [business_domain_and_scope]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%B0-Business-Domain-&-Scope
 [a_closer_look_on_our_scope]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%94%8D-A-closer-look-on-our-scope
@@ -47,3 +49,4 @@
 [products]: https://github.com/Melandel/team-wiki/wiki/%E2%96%B6-Products
 [projects]: https://github.com/Melandel/team-wiki/wiki/%E2%9A%94-Projects
 [archive]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%97%82-Archive
+[my_nice_product]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%8E%A8-MyNiceProduct
