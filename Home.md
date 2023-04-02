@@ -15,7 +15,7 @@ You can use the [trombinoscope][trombi] if you are looking for some visual flare
 * [Minh-Tâm TRAN][Minhtam_personalreadme] - Developer ; in the organization since `September the 20th 2021` 
 * Alice DOE - Developer ; in the organization since `January the 3rd 2022`
 
-### Former Team Members
+Former Team Members:
 * Foo BAR - a flying developer that stayed until `November the 15th 2021` ; in the organization since `October the 30th 2017`
 * Qux Quux - formerly Product Owner until `May the 23rd 2022` ; in the organization since `September the 1st 2021`
 
