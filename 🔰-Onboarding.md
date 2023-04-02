@@ -7,7 +7,8 @@ We made a wiki for you with everything you need:
   * 📖 Background information to help you understand how things evolved to what they are now
   * 🔍 An inventory of all locations to the resources related to the application so you can look at the data right in the eyes
 * Please read our 🔰 Onboarding pages to be properly introduced with younited, its organization and its business domain!
-  🚀 Start with [💬 Organizational terminology][terminology]
+
+🚀 Start with [💬 Organizational terminology][terminology]
 
 
 We hope you will enjoy being part of this team!
@@ -18,12 +19,12 @@ We hope you will enjoy being part of this team!
 
 Other things will be of interest:
 * Meeting the people!
-  -> The tech leads of adjacent teams: [`FillMe`][adjacent_team_1], [`FillMe`][adjacent_team_2], [`FillMe`][adjacent_team_3], 
-  -> Our dear [team members][team], and in particular your amazing PO :D
-  -> Credit Strategy Manager
-  -> Product Manager
-  -> Engineering Manager
-  -> CTO
+  * The tech leads of adjacent teams: [`FillMe`][adjacent_team_1], [`FillMe`][adjacent_team_2], [`FillMe`][adjacent_team_3], 
+  * Our dear [team members][team], and in particular your amazing PO :D
+  * Credit Strategy Manager
+  * Product Manager
+  * Engineering Manager
+  * CTO
 * Playing `FillMe`
   You're going to experience `FillMe`
 * Participating in `FillMe`
