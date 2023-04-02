@@ -30,6 +30,7 @@
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🕝 Timeline & Vision][timeline_and_vision]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[📕 How to][how_to]  
 > &nbsp;&nbsp;&nbsp;&nbsp;[📖 Key Topics][key_topics]  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Testing strategy`  
 > &nbsp;&nbsp;&nbsp;&nbsp;[🔍 Resources][resources]  
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Source Code`  
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Release notes`  
