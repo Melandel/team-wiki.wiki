@@ -68,7 +68,7 @@ record MyObject
     }
     catch (Exception developerMistake)
     {
-      var ex = DomainModelIntegrityException.FromException(developerMistake);
+      var ex = DomainModelIntegrityException.CreateFromException(developerMistake);
       ex.Data.Add(nameof(someRecord), someRecord);
       throw ex;
     }
