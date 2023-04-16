@@ -40,12 +40,12 @@ Presentation of a Clean Architecture refactoring for SomeApp
 record MyObject
 {
   readonly int? _someProperty;
-  MyObject(int? nullableIntegerParameter)
+  MyObject(int? i)
   {
-    _someProperty = nullableIntegerParameter switch
+    _someProperty = iswitch
     {
-      < 0 => throw DomainModelIntegrityException.FromInvalidPropertyValue(GetType(), nameof(_someProperty), nullableIntegerParameter),
-      _   => nullableIntegerParameter
+      < 0 => throw DomainModelIntegrityException.FromInvalidPropertyValue(GetType(), nameof(_someProperty), i),
+      _   => i
     };
   }
 
