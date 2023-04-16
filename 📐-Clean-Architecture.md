@@ -44,8 +44,8 @@ record MyObject
   {
     _someProperty = nullableIntegerParameter switch
     {
-      var i when i < 0 => throw DomainModelIntegrityException.FromInvalidPropertyValue(GetType(), nameof(_someProperty), nullableIntegerParameter),
-      _                => nullableIntegerParameter
+      < 0 => throw DomainModelIntegrityException.FromInvalidPropertyValue(GetType(), nameof(_someProperty), nullableIntegerParameter),
+      _   => nullableIntegerParameter
     };
   }
 
