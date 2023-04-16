@@ -40,12 +40,12 @@ Presentation of a Clean Architecture refactoring for SomeApp
 record MyObject
 {
   readonly int? _someProperty;
-  MyObject(int? someProperty)
+  MyObject(int? paramValue)
   {
-    _someProperty = someProperty switch
+    _someProperty = paramValue switch
     {
-      var i when i < 0 => throw DomainModelIntegrityException.FromInvalidPropertyValue(someProperty, nameof(_someProperty), GetType().FullName),
-      _                => someProperty
+      var i when i < 0 => throw DomainModelIntegrityException.FromInvalidPropertyValue(GetType(), nameof(_someProperty), paramValue),
+      _                => paramValue
     };
   }
 
@@ -55,7 +55,7 @@ record MyObject
   public static MyObject FromNullableInteger(int? someNullableInteger)
   => new(someNullableInteger);
 
-  public static MyObject CreateFromSomeRecord(SomeRecord someRecord)
+  public static MyObject FromSomeRecord(SomeRecord someRecord)
   {
     try
     {
@@ -68,7 +68,7 @@ record MyObject
     }
     catch (Exception developerMistake)
     {
-      var ex = DomainModelIntegrityException.CreateFromException(developerMistake);
+      var ex = DomainModelIntegrityException.FromException(developerMistake);
       ex.Data.Add(nameof(someRecord), someRecord);
       throw ex;
     }
