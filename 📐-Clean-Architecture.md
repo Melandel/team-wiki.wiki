@@ -84,8 +84,8 @@ _SomeDiagram_
 
 ## Application layer
 SomeDiagram describing:
-1. Application Behavior (instructions such as `Fetch SomeDomain object`, `Run SomeDomainObject method`, `Format & Validate output`, `Persist a trace`
-1. Application Notions (classes such as IDs used for logs, ErrorHandlingDecorators, ApplicationExceptions: `BadUseCaseInputException`, `DataFetchingException`, `DataPersistenceException`, `ServiceProviderInstantiationException`, `UseCaseOutputIntegrityException`
+1. Application Behavior (instructions such as `Fetch SomeDomain object`, `Run SomeDomainObject method`, `Format & Validate output`, `Persist a trace`)
+1. Application Notions (classes such as IDs used for logs, ErrorHandlingDecorators, ApplicationExceptions: `BadUseCaseInputException`, `DataFetchingException`, `DataPersistenceException`, `ServiceProviderInstantiationException`, `UseCaseOutputIntegrityException`)
 
 ## Infrastructure stuff
 * because there might be two co-existing implementations of the same `ServiceProvider` depending on the `runtimeContext` (ex: legacy data flow vs target data flow), a `ServiceProviderFactory` can make sense in the infrastructure layer
