@@ -37,10 +37,10 @@ Presentation of a Clean Architecture refactoring for SomeApp
 
 ### When instanciating an object
 ```cs
-class Foo
+record MyObject
 {
   readonly int? _someProperty;
-  private Foo(int? someProperty)
+  MyObject(int? someProperty)
   {
     _someProperty = someProperty switch
     {
@@ -49,17 +49,17 @@ class Foo
     };
   }
 
-  public static Foo FromInteger(int someInteger)
+  public static MyObject FromInteger(int someInteger)
   => new(someInteger);
 
-  public static Foo FromNullableInteger(int? someNullableInteger)
+  public static MyObject FromNullableInteger(int? someNullableInteger)
   => new(someNullableInteger);
 
-  public static Foo FromSomeRecord(SomeRecord someRecord)
+  public static MyObject CreateFromSomeRecord(SomeRecord someRecord)
   {
     try
     {
-      return new(someRecord.SomeNestedRecord.SomeNullableInteger);
+      return new MyObject(someRecord.SomeNestedRecord.SomeNullableInteger);
     }
     catch (DomainModelIntegrityException ex)
     {
