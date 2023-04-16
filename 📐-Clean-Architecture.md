@@ -37,9 +37,20 @@ Presentation of a Clean Architecture refactoring for SomeApp
 
 ### When instanciating an object
 ```cs
+// Note: in C#,
+//   classes and records are internal by default
+//   members are private by default
+//   so the _only_ access modifier keyword needed most of the time is `public`
 record MyObject
 {
+  ////////////
+  // fields //
+  ////////////
   readonly int? _someProperty;
+
+  /////////////////////////////////////////////////////////////////////
+  // private constructor that mutualizes object integrity validation //
+  /////////////////////////////////////////////////////////////////////
   MyObject(int? i)
   {
     _someProperty = i switch
@@ -49,12 +60,11 @@ record MyObject
     };
   }
 
-  public static MyObject FromInteger(int someInteger)
-  => new(someInteger);
-
-  public static MyObject FromNullableInteger(int? someNullableInteger)
-  => new(someNullableInteger);
-
+  ////////////////////////////////////////////////////////
+  // public factory methods for constructing the object //
+  ////////////////////////////////////////////////////////
+  public static MyObject FromInteger        (int  someInteger)         => new(someInteger);
+  public static MyObject FromNullableInteger(int? someNullableInteger) => new(someNullableInteger);
   public static MyObject FromSomeRecord(SomeRecord someRecord)
   {
     try
@@ -72,7 +82,14 @@ record MyObject
       ex.Data.Add(nameof(someRecord), someRecord);
       throw ex;
     }
+
+  ///////////////////////////////////////////////////////////////////////////////////////////////////////
+  // implicit conversion operators to prevent boilerplate code such as `.ToString()` or `Guid.Parse()` //
+  ///////////////////////////////////////////////////////////////////////////////////////////////////////
+  public static implicit operator int?(MyObject obj) => obj._someProperty;
+  public static implicit operator string(MyObject obj) => obj._someProperty?.ToString();
 }
+
 
 record SomeRecord(SomeNestedRecord SomeNestedRecord);
 record SomeNestedRecord(int? SomeNullableInteger);
