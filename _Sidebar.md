@@ -80,4 +80,4 @@
 [developer_setup]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%9A%80-Developer-setup
 [main_workflow]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%B9-Main-Workflow
 [timeline_and_vision]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%95%9D-Timeline-&-Vision
-[clean_architecture]: https://github.com/Melandel/team-wiki/wiki/Clean-Architecture
+[clean_architecture]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%93%90-Clean-Architecture
