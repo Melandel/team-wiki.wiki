@@ -1,4 +1,4 @@
-Presentation of a Clean Architecture refactoring for SomeApp
+Presentation of Minh-Tâm's personal vision of Clean Architecture
 
 ## Vision
 * **Fearless programming**: when modifying, adding or removing code, zero fear
