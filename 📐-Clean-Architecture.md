@@ -42,7 +42,7 @@ record MyObject
   readonly int? _someProperty;
   MyObject(int? i)
   {
-    _someProperty = iswitch
+    _someProperty = i switch
     {
       < 0 => throw DomainModelIntegrityException.FromInvalidPropertyValue(GetType(), nameof(_someProperty), i),
       _   => i
