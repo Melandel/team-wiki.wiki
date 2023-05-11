@@ -46,7 +46,7 @@
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Postman Collection`  
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Architecture Decision Log`  
 
-> [<u>**📐 Clean Architecture**</u>][clean_architecture]
+> [<u>**📐 Clean Architecture**</u>][clean_architecture]  
 > [<u>**Test Suite Design</u>][test_suite_design]
 
 [organizational_terminology]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%92%AC-Organizational-terminology
