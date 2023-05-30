@@ -56,7 +56,7 @@
 [technical_breakdown]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%A7%B1-Technical-Breakdown
 [from_backlog_to_prod]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%9A%80-From-Backlog-to-Prod
 [development_guidelines]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%8D-Development-guidelines
-[documentation]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%8D-Development-guidelines
+[documentation]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%93%9A-Documentation
 [configuration]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%94%A7-Configuration
 [monitoring]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%91%80-Monitoring
 [investigation]: https://github.com/Melandel/team-wiki/wiki/%F0%9F%95%B5-Investigation
