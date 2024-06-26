@@ -4,6 +4,6 @@
 ## Email addresses
 ## Chat
 ## Videoconferencing
-## Leave & Holidays
+## Leaves & Absences
 ## Work from home
 ## Shared resources
